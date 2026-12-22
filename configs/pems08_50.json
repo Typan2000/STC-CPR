@@ -1,0 +1,18 @@
+{
+  "dataset": "pems08",
+  "value_scale": 500.0,
+  "unknown_ratio": 50,
+  "batch_size": 8,
+  "end": 512,
+  "epochs": 200,
+  "patience": 50,
+  "time_len": 24,
+  "layers": 2,
+  "learning_rate": 0.0005,
+  "cluster_k": 30,
+  "proto_m": 20,
+  "train_mask_count": 40,
+  "embed_dim": 32,
+  "seed": 1,
+  "skip": 256
+}
